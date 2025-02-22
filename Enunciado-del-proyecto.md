@@ -8,10 +8,6 @@ El aplicativo se desarrolla bajo la metodología ágil Scrum y está construido 
 
 ✔ Dashboard interactivo: Muestra gráficos claros sobre el estado financiero del usuario.
 
-✔ Gestión sin conexión a internet: Almacena los datos localmente con Room Database, asegurando acceso incluso sin red.
-
-✔ Posible integración futura con IA: Para ofrecer análisis financieros personalizados y predicciones de gastos.
-
 #### Diferenciación del producto:
 
 A diferencia de otras aplicaciones financieras en la nube, FinazApp prioriza la privacidad y seguridad de los datos al almacenarlos en el dispositivo del usuario. Esto lo convierte en una alternativa ideal para quienes buscan control total sobre su información sin depender de terceros.
