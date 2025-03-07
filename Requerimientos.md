@@ -20,7 +20,4 @@
 | R-17 | Crear alcancías digitales | permite la creación de alcancias para que establecer una meta a largo plazo. ejemplo (vacaciones , fiesta, etc...) | Alta |
 | R-18 | Listar gastos de forma ascendente | Permite al usuario listar sus gastos de forma ascendente (de menor a mayor) | Baja |
 | R-19 | Listar gastos de forma descendente | Permite al usuario listar sus gastos de forma descendente (de mayor a menor) | Baja |
-| R-20 | Recuperar contraseña | Permite a los usuarios recuperar sus contraseñas con el email que registraron al crear la cuenta mediante el protocolo SMTP y JWT | Baja |
-| R-21 | Generar consejos | Permite a los usuarios ver consejos acerca del manejo adecuado de las finanza | Baja |
-| R-22 | Generar consejos personalizados | Permite a los usuarios ver consejos acerca del manejo de sus finanzas mediante una API de IA |Media|
-| R-23 | Consultar gastos por fechas | Permite a los usuarios consultar los gastos por un rango de fechas específico |Alta|
+
