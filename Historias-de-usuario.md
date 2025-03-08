@@ -20,13 +20,4 @@
 | HU-17 | Como usuario, quiero generar reportes gráficos para analizar mis gastos en diferentes periodos de tiempo. | Permite visualizar los gastos de forma semanal, mensual y anual. | Media |
 | HU-18 | Como usuario, quiero recibir recomendaciones financieras personalizadas para mejorar mi manejo del dinero. | Permite la generación de recomendaciones en base al uso de la app. | Alta |
 | HU-19 | Como usuario, quiero crear alcancías digitales para establecer metas de ahorro a largo plazo. | Permite la creación de alcancías con objetivos específicos (ej. vacaciones, fiesta, etc.). | Alta |
-| HU-20 | Como usuario, quiero listar mis gastos de forma ascendente para visualizar los menores gastos primero. | Permite ordenar los gastos de menor a mayor. | Baja |
-| HU-21 | Como usuario, quiero listar mis gastos de forma descendente para visualizar los mayores gastos primero. | Permite ordenar los gastos de mayor a menor. | Baja |
-| HU-22 | Como usuario, quiero recuperar mi contraseña en caso de olvidarla para poder seguir usando la aplicación. | Permite recuperar la contraseña mediante email usando SMTP y JWT. | Baja |
-| HU-23 | Como usuario, quiero recibir consejos sobre manejo financiero en Colombia para mejorar mis hábitos económicos. | Permite acceder a recomendaciones generales sobre finanzas. | Baja |
-| HU-24 | Como usuario, quiero recibir consejos personalizados basados en mi comportamiento financiero. | Permite la generación de consejos mediante una API de IA. | Media |
-| HU-25 | Como usuario, quiero consultar mis gastos por un rango de fechas específico para analizar mis finanzas en determinado periodo. | Permite filtrar gastos por fecha. | Alta |
-| HU-26 | Como usuario, quiero registrar un depósito para mi alcancía. | Permite registrar un depósito . | Alta |
-| HU-27 | Como usuario , quiero modificar un depósito de una alcancía en específico. | Permite modificar depósito. | Alta |
-| HU-28 | Como usuario, quiero eliminar un depósito de una alcancía en específico. | Permite eliminar depósito. | Alta |
 
