@@ -1,8 +1,8 @@
 | ID | Historia | PHU |
 | - | - | - |
-|HU01|||
-|HU02|||
-|HU03|||
+|HU01| Registrar usuarios ||
+|HU02| Autenticar usuarios||
+|HU03| Registrar ingresos mensuales||
 |HU04|||
 |HU05|||
 |HU06|||
