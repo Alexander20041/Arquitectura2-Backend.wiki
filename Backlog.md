@@ -4,19 +4,19 @@
 |HU02| Autenticar usuarios||
 |HU03| Registrar ingresos mensuales||
 |HU04| Registrar ingresos casuales||
-|HU05|||
-|HU06|||
-|HU07|||
-|HU08|||
-|HU09|||
-|HU10|||
-|HU11|||
-|HU12|||
-|HU13|||
-|HU14|||
-|HU15|||
-|HU16|||
-|HU17|||
-|HU18|||
-|HU19|||
-
+|HU05| Modificar ingresos mensuales ||
+|HU06| Modificar ingresos casuales ||
+|HU07| Eliminar ingresos ,mensuales y casuales ||
+|HU08| Registrar gastos ||
+|HU09| Listar gastos por categoría ||
+|HU10| Modificar y eliminar gastos por categoría ||
+|HU11| Visualizar gastos en gráfico de torta ||
+|HU12| Crear Recordatorios ||
+|HU13| Actualizar recordatorios a pagado o vencido ||
+|HU14| Crear alertas ||
+|HU15| Modificar y eliminar alertas ||
+|HU16| Generar reportes de forma gráfica ||
+|HU17| Generar recomendaciones ||
+|HU18| Crear alcancías digitales ||
+|HU19| Listar gastos de forma ascendente ||
+|HU20| Listar gastos de forma descendente ||
