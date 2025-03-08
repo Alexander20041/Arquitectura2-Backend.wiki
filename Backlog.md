@@ -3,7 +3,7 @@
 |HU01| Registrar usuarios ||
 |HU02| Autenticar usuarios||
 |HU03| Registrar ingresos mensuales||
-|HU04|||
+|HU04| Registrar ingresos casuales||
 |HU05|||
 |HU06|||
 |HU07|||
