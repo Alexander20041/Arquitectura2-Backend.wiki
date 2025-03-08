@@ -17,7 +17,7 @@
 | R-15 | Modificar y eliminar alertas | permite la eliminación o modificación de las alertas | Media |
 | R-16 | Generar reportes de forma gráfica | permite la visualización de los gastos realizados de forma semanal, mensual y anual | Media |
 | R-17 | Generar recomendaciones | permite la creación de recomendaciones personalizadas en base al uso de la app del usuario  | Alta |
-| R-17 | Crear alcancías digitales | permite la creación de alcancias para que establecer una meta a largo plazo. ejemplo (vacaciones , fiesta, etc...) | Alta |
-| R-18 | Listar gastos de forma ascendente | Permite al usuario listar sus gastos de forma ascendente (de menor a mayor) | Baja |
-| R-19 | Listar gastos de forma descendente | Permite al usuario listar sus gastos de forma descendente (de mayor a menor) | Baja |
+| R-18 | Crear alcancías digitales | permite la creación de alcancias para que establecer una meta a largo plazo. ejemplo (vacaciones , fiesta, etc...) | Alta |
+| R-19 | Listar gastos de forma ascendente | Permite al usuario listar sus gastos de forma ascendente (de menor a mayor) | Baja |
+| R-20 | Listar gastos de forma descendente | Permite al usuario listar sus gastos de forma descendente (de mayor a menor) | Baja |
 
