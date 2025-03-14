@@ -1,5 +1,15 @@
 ## Backlog
 Historia de usuario Pivote
+
+| ID | Título | Complejidad | Horas |
+| - | - | - | - |
+|HU02| Autenticar usuarios |  L |  35 |
+
+## Actividades
+
+Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se divide el trabajo en la siguiente secuencia de actividades
+
+
 | ID | Historia | PHU |
 | - | - | - |
 |HU01| Registrar usuarios ||
