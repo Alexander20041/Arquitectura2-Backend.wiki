@@ -1,4 +1,5 @@
 ## Backlog
+Historia de usuario Pivote
 | ID | Historia | PHU |
 | - | - | - |
 |HU01| Registrar usuarios ||
