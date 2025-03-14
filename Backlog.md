@@ -22,7 +22,7 @@ Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se
 ## Backlog MVP
 
 
-| ID | Historia | PHU |
+| ID | Historia | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |  
 | - | - | - |
 |HU01| Registrar usuarios ||
 |HU02| Autenticar usuarios||
