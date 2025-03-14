@@ -24,7 +24,7 @@ Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se
 
 | ID | Historia | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |  
 | - | - | - | - | - | - | - | - | - | 
-|HU01| Registrar usuarios ||
+|[HU01](HU01)| Registrar usuarios ||
 |HU02| Autenticar usuarios||
 |HU03| Registrar ingresos mensuales||
 |HU04| Registrar ingresos casuales||
