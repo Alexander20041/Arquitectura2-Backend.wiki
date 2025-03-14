@@ -3,11 +3,22 @@ Historia de usuario Pivote
 
 | ID | Título | Complejidad | Horas |
 | - | - | - | - |
-|HU02| Autenticar usuarios |  L |  35 |
+|HU02| Autenticar usuarios |  L |  48 |
 
 ## Actividades
 
 Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se divide el trabajo en la siguiente secuencia de actividades
+
+| ID | Descripción | Horas |
+| - | - | - |
+|1| Análisis y planificación |  4 |
+|2| Diseño de la interfaz de usuario (UI) |  10 |
+|3| Desarrollo del backend |  12 |
+|4| Desarrollo del frontend|  12 |
+|5| Pruebas|  5 |
+|6| Documentación|  5 |
+
+
 
 
 | ID | Historia | PHU |
