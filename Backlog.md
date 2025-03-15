@@ -26,7 +26,7 @@ Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se
 | - | - | - | - | - | - | - | - | - | -|
 |[HU01](HU01)| Registrar usuarios |S| 15 | X | ||||Alexander Forero |
 |HU02| Autenticar usuarios|L| 48 | X | 
-|HU03| Registrar ingresos mensuales|S| 15 | X | Alexander Forero |
+|HU03| Registrar ingresos mensuales|S| 15 | X ||||Alexander Forero |
 |HU04| Registrar ingresos casuales|S| 15 | | X |
 |HU05| Modificar ingresos mensuales |S| 15 || X |Alexander Forero |
 |HU06| Modificar ingresos casuales |S| 15 || X |
