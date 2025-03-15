@@ -35,10 +35,10 @@ Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se
 |HU09| Listar gastos por categoría |L| 30 |||X|||Alexander Forero |
 |HU10| Modificar y eliminar gastos por categoría |L| 20 |||X||| Manuel Pinzón |
 |HU11| Visualizar gastos en gráfico de torta |XL| 72 |||X| ||Alexander Forero |
-|HU12| Crear Recordatorios |XL| 48 ||||X||| Manuel Pinzón |
+|HU12| Crear Recordatorios |XL| 48 ||||X|| Manuel Pinzón |
 |HU13| Actualizar recordatorios a pagado o vencido |S| 15 ||||X|| Alexander Forero |
-|HU14| Crear alertas |L| 20 ||||X|||Manuel Pinzón|
-|HU15| Modificar y eliminar alertas |S| 20 ||||X| Alexander Forero |
+|HU14| Crear alertas |L| 20 ||||X||Manuel Pinzón|
+|HU15| Modificar y eliminar alertas |S| 20 |||||X| Alexander Forero |
 |HU16| Generar reportes de forma gráfica |L| 30 |||||X| Manuel Pinzón |
 |HU17| Generar recomendaciones |L| 30 |||||X| Alexander Forero |
 |HU18| Listar gastos de forma ascendente |S| 15 |||||X| Manuel Pinzón |
