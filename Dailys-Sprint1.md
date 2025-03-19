@@ -1,3 +1,6 @@
+Asistentes: ⬜ Manuel Pinzón-desarrollador 
+            ⬜ Alexander Forero-desarrollador 
+
 # Daily 1
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
