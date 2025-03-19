@@ -1,4 +1,4 @@
-# Sprint Backlog 2
+## Sprint Backlog 2
 
 | ID | Historia | PHU | Responsable |
 | - | - | - | - |
