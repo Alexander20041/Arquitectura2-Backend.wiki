@@ -1,5 +1,11 @@
 # Daily 1
 
+Asistentes: 
+
+⬜ Manuel Pinzón-desarrollador  
+           
+⬜ Alexander Forero-desarrollador
+
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
 |[HU08](HU08)| | | | |
@@ -7,6 +13,11 @@
 
 
 # Daily 2
+Asistentes: 
+
+⬜ Manuel Pinzón-desarrollador  
+           
+⬜ Alexander Forero-desarrollador
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
