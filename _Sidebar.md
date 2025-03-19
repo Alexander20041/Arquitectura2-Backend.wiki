@@ -1,8 +1,8 @@
-Descripción general 
+## Descripción general 
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 * [Requerimientos](Requerimientos)
 * [Historias de usuario](Historias-de-usuario)
 
-Backlog
+## Backlog
 * [Backlog](Backlog)
-* [Daily1](Daily)
+  * [Daily1](Daily)
