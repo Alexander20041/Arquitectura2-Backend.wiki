@@ -1,3 +1,4 @@
+⬜
 ✅
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
