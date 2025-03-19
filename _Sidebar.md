@@ -13,4 +13,8 @@
 
 ## Dailys
 
-* [Dailys Sprint](Dailys-Sprint)
+* [Daily's Sprint 1](Dailys-Sprint1)
+* [Daily's Sprint 2](Dailys-Sprint2)
+* [Daily's Sprint 3](Dailys-Sprint3)
+* [Daily's Sprint 4](Dailys-Sprint4)
+* [Daily's Sprint 5](Dailys-Sprint5)
