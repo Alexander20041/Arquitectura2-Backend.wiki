@@ -6,7 +6,7 @@ Asistentes:
 ⬜ Alexander Forero-desarrollador
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU16](HU16)| | | | |
+|[HU16](HU16)| Manuel Pinzón | | | |
 |[HU17](HU17)| | | | |
 
 
@@ -18,5 +18,5 @@ Asistentes:
 ⬜ Alexander Forero-desarrollador
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU18](HU18)| | | | |
+|[HU18](HU18)| Manuel Pinzón | | | |
 |[HU19](HU19)| | | | |
