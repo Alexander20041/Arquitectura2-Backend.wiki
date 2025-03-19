@@ -1,4 +1,8 @@
-| Código | HU | PHU | Responsable |
-| - | - | - |
-| Manuel Pinzón Hernández | mpinzonh1@ucentral.edu.co | Desarrollador |
-| Alexander Forero Consuegra | aforeroc5@ucentral.edu.co | Desarrollador |
+## Sprint Backlog 1
+
+| ID | Historia | PHU | Responsable |
+| - | - | - | - |
+|[HU04](HU04)| Registrar ingresos casuales|S|Manuel Pinzón |
+|[HU05](HU05)| Modificar ingresos mensuales |S|Alexander Forero |
+|[HU06](HU06)| Modificar ingresos casuales |S| Manuel Pinzón |
+|[HU07](HU07)| Eliminar ingresos ,mensuales y casuales |S|Alexander Forero |
