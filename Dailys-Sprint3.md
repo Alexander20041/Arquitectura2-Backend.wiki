@@ -8,7 +8,7 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU08](HU08)| | | | |
+|[HU08](HU08)| Manuel Pinzón | | | |
 |[HU09](HU09)| | | | |
 
 
@@ -21,5 +21,5 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU10](HU10)| | | | |
+|[HU10](HU10)| Manuel Pinzón | | | |
 |[HU11](HU11)| | | | |
