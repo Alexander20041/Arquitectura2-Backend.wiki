@@ -5,4 +5,4 @@ Descripción general
 
 Backlog
 * [Backlog](Backlog)
-** [Daily1](Daily)
+* [Daily1](Daily)
