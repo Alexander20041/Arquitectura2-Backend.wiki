@@ -10,7 +10,7 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU01](HU01)| | | | |
+|[HU01](HU01)| Alexander Forero | | | |
 |[HU02](HU02)| Manuel Pinzón | | | |
 
 
@@ -24,6 +24,6 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU03](HU03)| | | | |
+|[HU03](HU03)| Alexander Forero | | | |
 
 
