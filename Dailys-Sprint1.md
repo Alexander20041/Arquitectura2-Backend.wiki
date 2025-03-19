@@ -2,14 +2,14 @@
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU1](HU1)| | | | |
-|[HU2](HU2)| | | | |
+|[HU01](HU01)| | | | |
+|[HU02](HU02)| | | | |
 
 
 # Daily 2
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU3](HU3)| | | | |
+|[HU03](HU03)| | | | |
 
 
