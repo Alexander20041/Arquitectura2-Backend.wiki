@@ -1,6 +1,6 @@
 # Daily 1
 
-## Fecha: 23-03-2015 Hora: 10:00 AM
+## Fecha: 29-03-2025 Hora: 10:00 AM
 
 Asistentes: 
 
@@ -18,16 +18,16 @@ Asistentes:
 
 # Daily 2
 
-## Fecha: 26-03-2025 Hora: 04:00 PM
+## Fecha: 02-04-2025 Hora: 04:00 PM
 
 Asistentes: 
 
-⬜ Manuel Pinzón-desarrollador  
+✅ Manuel Pinzón-desarrollador  
            
 ✅ Alexander Forero-desarrollador
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU03](HU03)| Alexander Forero | Creé la entidad y la tabla en la base de datos para almacenar los ingresos. | Estoy diseñando el formulario en la interfaz para que el usuario pueda ingresar sus ingresos. | Implementaré la conexión entre la interfaz y la base de datos para guardar la información. |
+|[HU04](HU04)| Alexander Forero | Creé la entidad y la tabla en la base de datos para almacenar los ingresos. | Estoy diseñando el formulario en la interfaz para que el usuario pueda ingresar sus ingresos. | Implementaré la conexión entre la interfaz y la base de datos para guardar la información. |
 
 
