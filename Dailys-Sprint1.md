@@ -34,7 +34,7 @@ Asistentes:
 
 # Daily 3
 
-## Fecha: 1-04-2025 Hora: 12:00 PM
+## Fecha: 11-04-2025 Hora: 12:00 PM
 
 Asistentes: 
 
@@ -44,4 +44,5 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU04](HU04)| Alexander Forero | Creé la entidad y la tabla en la base de datos para almacenar los ingresos. | Estoy diseñando el formulario en la interfaz para que el usuario pueda ingresar sus ingresos. | Implementaré la conexión entre la interfaz y la base de datos para guardar la información. |
+|[HU04](HU04)| Manuel Pinzón | Creé la entidad y la tabla en la base de datos para almacenar los ingresos. | Estoy diseñando el formulario en la interfaz para que el usuario pueda ingresar sus ingresos. | Implementaré la conexión entre la interfaz y la base de datos para guardar la información. |
+|[HU05](HU05)| Alexander Forero | Creé la entidad y la tabla en la base de datos para almacenar los ingresos. | Estoy diseñando el formulario en la interfaz para que el usuario pueda ingresar sus ingresos. | Implementaré la conexión entre la interfaz y la base de datos para guardar la información. |
