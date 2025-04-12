@@ -8,6 +8,7 @@
 | HU-05 | Como usuario, quiero modificar mis ingresos mensuales para actualizar mi presupuesto según sea necesario. | Permite la modificación de presupuestos mensuales registrados. | Media |
 | HU-06 | Como usuario, quiero modificar mis ingresos casuales para reflejar cambios en mis finanzas. | Permite la modificación de ingresos casuales. | Media |
 | HU-07 | Como usuario, quiero eliminar ingresos mensuales y casuales que ya no sean relevantes para mi presupuesto. | Permite la eliminación de los ingresos. | Media |
+| HU-08 | Como usuario, quiero listar mis ingresos. | Permite el listado de los ingresos. | Alta |
 | HU-08 | Como usuario, quiero registrar mis gastos por categorías para organizar mis finanzas personales. | Permite el registro de gastos por categorías como gastos hormiga, servicios, mercado, alimentación y transporte. | Alta |
 | HU-09 | Como usuario, quiero listar mis gastos por categoría para visualizar en qué estoy gastando mi dinero. | Permite el listado de gastos por categorías. | Alta |
 | HU-10 | Como usuario, quiero modificar o eliminar mis gastos por categoría para mantener mi información actualizada. | Permite la modificación y eliminación de gastos. | Alta |
@@ -19,5 +20,5 @@
 | HU-16 | Como usuario, quiero modificar o eliminar alertas para gestionar mejor mis notificaciones de control de gastos. | Permite la modificación y eliminación de alertas. | Media |
 | HU-17 | Como usuario, quiero generar reportes gráficos para analizar mis gastos en diferentes periodos de tiempo. | Permite visualizar los gastos de forma semanal, mensual y anual. | Media |
 | HU-18 | Como usuario, quiero recibir recomendaciones financieras personalizadas para mejorar mi manejo del dinero. | Permite la generación de recomendaciones en base al uso de la app. | Alta |
-| HU-19 | Como usuario, quiero crear alcancías digitales para establecer metas de ahorro a largo plazo. | Permite la creación de alcancías con objetivos específicos (ej. vacaciones, fiesta, etc.). | Alta |
+
 
