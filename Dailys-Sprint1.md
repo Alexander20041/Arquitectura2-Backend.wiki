@@ -12,11 +12,7 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU01](HU01)| Alexander Forero | Implementé el endpoint /Finanzapp/registro en el controlador, utilizando el método @PostMapping para recibir los datos del usuario mediante un objeto UsuarioDTO.
-
-En el servicio, desarrollé la lógica para construir un nuevo usuario con el patrón builder, se encriptó la contraseña, se asignaron los roles desde el repositorio de roles, y finalmente se guardó el usuario en la base de datos.
-
-El DTO de respuesta se construyó manualmente para retornar solo los datos necesarios. | Realizo pruebas de integración para asegurar que el proceso de registro funcione correctamente, tanto con datos válidos como con posibles errores (ej. rol inexistente, datos faltantes). También estoy documentando el endpoint para su futura integración en Swagger. | Validaré que el registro maneje adecuadamente errores como duplicidad de usuarios o emails. Además, iniciaré la implementación de validaciones a nivel DTO y aplicaré mensajes de error más claros para el cliente. También se contempla una posible mejora usando ModelMapper para facilitar el mapeo entre entidad y DTO. |
+|[HU01](HU01)| Alexander Forero | Implementé el endpoint /Finanzapp/registro en el controlador, utilizando el método @PostMapping para recibir los datos del usuario mediante un objeto UsuarioDTO.En el servicio, desarrollé la lógica para construir un nuevo usuario con el patrón builder, se encriptó la contraseña, se asignaron los roles desde el repositorio de roles, y finalmente se guardó el usuario en la base de datos.El DTO de respuesta se construyó manualmente para retornar solo los datos necesarios. | 1. Realizo pruebas de integración para asegurar que el proceso de registro funcione correctamente, tanto con datos válidos como con posibles errores (ej. rol inexistente, datos faltantes). 1. También estoy documentando el endpoint para su futura integración en Swagger. | Validaré que el registro maneje adecuadamente errores como duplicidad de usuarios o emails. Además, iniciaré la implementación de validaciones a nivel DTO y aplicaré mensajes de error más claros para el cliente. También se contempla una posible mejora usando ModelMapper para facilitar el mapeo entre entidad y DTO. |
 
 
 # Daily 2
