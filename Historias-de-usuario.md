@@ -6,7 +6,7 @@
 | [HU03](HU03) | Como usuario, quiero registrar mis ingresos mensuales para llevar un control de mi presupuesto. | Permite el registro de presupuestos mensuales que se actualizan mes a mes. | Alta |
 | [HU04](HU04) | Como usuario, quiero registrar ingresos casuales para administrar entradas de dinero no recurrentes. | Permite el registro de presupuestos casuales como regalos, deudas, etc. | Alta |
 | [HU05](HU05) | Como usuario, quiero modificar mis ingresos mensuales para actualizar mi presupuesto según sea necesario. | Permite la modificación de presupuestos mensuales registrados. | Media |
-| HU-06 | Como usuario, quiero modificar mis ingresos casuales para reflejar cambios en mis finanzas. | Permite la modificación de ingresos casuales. | Media |
+| [HU06](HU06) | Como usuario, quiero modificar mis ingresos casuales para reflejar cambios en mis finanzas. | Permite la modificación de ingresos casuales. | Media |
 | HU-07 | Como usuario, quiero eliminar ingresos mensuales y casuales que ya no sean relevantes para mi presupuesto. | Permite la eliminación de los ingresos. | Media |
 | HU-08 | Como usuario, quiero listar mis ingresos. | Permite el listado de los ingresos. | Alta |
 | HU-08 | Como usuario, quiero registrar mis gastos por categorías para organizar mis finanzas personales. | Permite el registro de gastos por categorías como gastos hormiga, servicios, mercado, alimentación y transporte. | Alta |
