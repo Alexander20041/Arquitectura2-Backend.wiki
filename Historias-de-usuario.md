@@ -10,7 +10,7 @@
 | [HU07](HU07) | Como usuario, quiero eliminar ingresos mensuales y casuales que ya no sean relevantes para mi presupuesto. | Permite la eliminación de los ingresos. | Media |
 | HU08 | Como usuario, quiero listar mis ingresos. | Permite el listado de los ingresos. | Alta |
 | [HU08](HU08) | Como usuario, quiero registrar mis gastos por categorías para organizar mis finanzas personales. | Permite el registro de gastos por categorías como gastos hormiga, servicios, mercado, alimentación y transporte. | Alta |
-| HU-09 | Como usuario, quiero listar mis gastos por categoría para visualizar en qué estoy gastando mi dinero. | Permite el listado de gastos por categorías. | Alta |
+| [HU09](HU09) | Como usuario, quiero listar mis gastos por categoría para visualizar en qué estoy gastando mi dinero. | Permite el listado de gastos por categorías. | Alta |
 | HU-10 | Como usuario, quiero modificar o eliminar mis gastos por categoría para mantener mi información actualizada. | Permite la modificación y eliminación de gastos. | Alta |
 | HU-11 | Como usuario, quiero visualizar mis gastos en un gráfico de torta para entender mejor mi distribución financiera. | Permite visualizar los gastos junto con el dinero disponible en un gráfico circular. | Alta |
 | HU-12 | Como usuario, quiero crear recordatorios de pagos para evitar olvidos y manejar mis finanzas mejor. | Permite crear recordatorios personalizables para pagos. | Alta |
