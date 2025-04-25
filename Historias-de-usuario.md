@@ -3,7 +3,7 @@
 |------|---------------------|-------------|-----------|
 | [HU01](HU01) | Como usuario, quiero registrarme en la aplicación para poder acceder a sus funcionalidades. | Permite crear la cuenta de un usuario. | Alta |
 | [HU02](HU02) | Como usuario, quiero autenticarme en la aplicación para acceder a mis datos de manera segura. | Permite validar las credenciales de los usuarios y generar un JWT para acceder a los endpoints. | Alta |
-| HU-03 | Como usuario, quiero registrar mis ingresos mensuales para llevar un control de mi presupuesto. | Permite el registro de presupuestos mensuales que se actualizan mes a mes. | Alta |
+| [HU03](HU03) | Como usuario, quiero registrar mis ingresos mensuales para llevar un control de mi presupuesto. | Permite el registro de presupuestos mensuales que se actualizan mes a mes. | Alta |
 | HU-04 | Como usuario, quiero registrar ingresos casuales para administrar entradas de dinero no recurrentes. | Permite el registro de presupuestos casuales como regalos, deudas, etc. | Alta |
 | HU-05 | Como usuario, quiero modificar mis ingresos mensuales para actualizar mi presupuesto según sea necesario. | Permite la modificación de presupuestos mensuales registrados. | Media |
 | HU-06 | Como usuario, quiero modificar mis ingresos casuales para reflejar cambios en mis finanzas. | Permite la modificación de ingresos casuales. | Media |
