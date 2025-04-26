@@ -8,11 +8,10 @@
 | [HU05](HU05) | Como usuario, quiero modificar mis ingresos mensuales para actualizar mi presupuesto según sea necesario. | Permite la modificación de presupuestos mensuales registrados. | Media |
 | [HU06](HU06) | Como usuario, quiero modificar mis ingresos casuales para reflejar cambios en mis finanzas. | Permite la modificación de ingresos casuales. | Media |
 | [HU07](HU07) | Como usuario, quiero eliminar ingresos mensuales y casuales que ya no sean relevantes para mi presupuesto. | Permite la eliminación de los ingresos. | Media |
-| HU08 | Como usuario, quiero listar mis ingresos. | Permite el listado de los ingresos. | Alta |
 | [HU08](HU08) | Como usuario, quiero registrar mis gastos por categorías para organizar mis finanzas personales. | Permite el registro de gastos por categorías como gastos hormiga, servicios, mercado, alimentación y transporte. | Alta |
 | [HU09](HU09) | Como usuario, quiero listar mis gastos por categoría para visualizar en qué estoy gastando mi dinero. | Permite el listado de gastos por categorías. | Alta |
 | [HU10](HU10) | Como usuario, quiero modificar o eliminar mis gastos por categoría para mantener mi información actualizada. | Permite la modificación y eliminación de gastos. | Alta |
-| HU-11 | Como usuario, quiero visualizar mis gastos en un gráfico de torta para entender mejor mi distribución financiera. | Permite visualizar los gastos junto con el dinero disponible en un gráfico circular. | Alta |
+| [HU11](HU11) | Como usuario, quiero visualizar mis gastos en un gráfico de torta para entender mejor mi distribución financiera. | Permite visualizar los gastos junto con el dinero disponible en un gráfico circular. | Alta |
 | HU-12 | Como usuario, quiero crear recordatorios de pagos para evitar olvidos y manejar mis finanzas mejor. | Permite crear recordatorios personalizables para pagos. | Alta |
 | HU-13 | Como usuario, quiero actualizar mis recordatorios a "pagado" o "vencido" para llevar un mejor control de mis obligaciones. | Permite la actualización del estado de los recordatorios y la cancelación de notificaciones programadas. | Media |
 | HU-14 | Como usuario, quiero eliminar recordatorios innecesarios. | Permite la eliminación del de los recordatorios y la cancelación de notificaciones programadas. | Media |
