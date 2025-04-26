@@ -16,7 +16,7 @@
 | [HU13](HU13) | Como usuario, quiero actualizar mis recordatorios a "pagado" o "vencido" para llevar un mejor control de mis obligaciones. | Permite la actualización del estado de los recordatorios y la cancelación de notificaciones programadas. | Media |
 | [HU14](HU14) | Como usuario, quiero eliminar recordatorios innecesarios. | Permite la eliminación del de los recordatorios y la cancelación de notificaciones programadas. | Media |
 | [HU15](HU15) | Como usuario, quiero establecer alertas para controlar mis gastos en cada categoría. | Permite crear alertas personalizadas cuando se sobrepasa un límite definido. | Media |
-| HU-16 | Como usuario, quiero modificar o eliminar alertas para gestionar mejor mis notificaciones de control de gastos. | Permite la modificación y eliminación de alertas. | Media |
+| [HU16](HU16) | Como usuario, quiero modificar o eliminar alertas para gestionar mejor mis notificaciones de control de gastos. | Permite la modificación y eliminación de alertas. | Media |
 | HU-17 | Como usuario, quiero generar reportes gráficos para analizar mis gastos en diferentes periodos de tiempo. | Permite visualizar los gastos de forma semanal, mensual y anual. | Media |
 | HU-18 | Como usuario, quiero recibir recomendaciones financieras personalizadas para mejorar mi manejo del dinero. | Permite la generación de recomendaciones en base al uso de la app. | Alta |
 
