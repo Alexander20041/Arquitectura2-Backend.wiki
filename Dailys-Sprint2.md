@@ -30,5 +30,4 @@ Asistentes:
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
 |[HU07](HU07)| Manuel Pinzón | Codifique la séptima historia de usuario| Probar que se cumple con la funcionalidad y hacer el pull request en la wiki | Empezar el tercer sprint y hacer lo correspondiente al frontend |
-|[HU08](HU08)| Alexander Forero | Codifique la octava historia de usuario |Probar que se cumple con la funcionalidad y hacer el pull request en la wiki|
-Empezar el tercer sprint y hacer lo correspondiente al frontend|
+|[HU08](HU08)| Alexander Forero | Codifique la octava historia de usuario |Probar que se cumple con la funcionalidad y hacer el pull request en la wiki| Empezar el tercer sprint y hacer lo correspondiente al frontend |
