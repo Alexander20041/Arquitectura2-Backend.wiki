@@ -8,8 +8,8 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU04](HU04)| Manuel Pinzón | | | |
-|[HU05](HU05)| Alexander Forero | | | |
+|[HU05](HU05)| Manuel Pinzón | | | |
+|[HU06](HU06)| Alexander Forero | | | |
 
 
 # Daily 2
@@ -21,5 +21,5 @@ Asistentes:
 
 | HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 | - | - | - | - | - |
-|[HU06](HU06)| Manuel Pinzón | | | |
-|[HU07](HU07)| Alexander Forero | | | |
+|[HU07](HU07)| Manuel Pinzón | | | |
+|[HU08](HU08)| Alexander Forero | | | |
