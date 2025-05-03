@@ -61,6 +61,6 @@ Asistentes:
 
 | Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                               |
 |--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
-| **Alexander Forero** | Hice el pull request de mis historias de usuario en la wiki, se desarrollo mi parte del backend  |    Desplegar el backend y la base de datos en render  |
+| **Alexander Forero** | Hice el pull request de mis historias de usuario en la wiki, se desarrollo mi parte del backend  | Ajustando la documentación | Desplegar el backend y la base de datos en render|
 | **Manuel Pinzón**    | Hice el pull request de mis historias de usuario en la wiki, se desarrollo mi parte del backend           | Ajuste de reglas y condiciones basadas en historial de gastos                          | Empezar a desarrollar el Front en Android Studio                    |
 
