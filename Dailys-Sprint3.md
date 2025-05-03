@@ -48,3 +48,19 @@ Asistentes:
 |--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
 | **Alexander Forero** | Desarrollo y pruebas para modificar/eliminar alertas (HU17)                          | Integración de lógica de alertas con sistema de notificaciones                         | Documentar el flujo completo de alertas y recordatorios (HU13, HU15, HU17)        |
 | **Manuel Pinzón**    | Lógica de generación de recomendaciones inicial implementada (HU18)                  | Ajuste de reglas y condiciones basadas en historial de gastos                          | Revisar y documentar HU14, HU16 y HU18 para cierre de sprint                      |
+
+## 🟦 Daily 4
+
+Fecha: 02/05/2025 Hora: 10:00 am
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
+| Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                               |
+|--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| **Alexander Forero** | Hice el pull request de mis historias de usuario en la wiki, se desarrollo mi parte del backend  |    Desplegar el backend y la base de datos en render  |
+| **Manuel Pinzón**    | Hice el pull request de mis historias de usuario en la wiki, se desarrollo mi parte del backend           | Ajuste de reglas y condiciones basadas en historial de gastos                          | Empezar a desarrollar el Front en Android Studio                    |
+
