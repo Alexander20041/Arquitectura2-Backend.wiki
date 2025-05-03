@@ -2,6 +2,14 @@
 
 ## 🟦 Daily 1
 
+Fecha: 21/04/2025 Hora: 10:00 am
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
 | Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                        |
 |--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
 | **Alexander Forero** | Revisión de estructura para actualizar recordatorios a pagado o vencido (HU13)       | Implementación de lógica con estados y fechas para actualización automática           | Iniciar HU15: crear lógica para generar alertas personalizadas              |
@@ -11,6 +19,14 @@
 
 ## 🟦 Daily 2
 
+Fecha: 24/04/2025 Hora: 10:00 am
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
 | Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                               |
 |--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
 | **Alexander Forero** | Estructura y endpoints para creación de alertas (HU15)                               | Validación de condiciones para la alerta y programación del disparador                 | Iniciar HU17: lógica para modificar y eliminar alertas                            |
@@ -19,6 +35,14 @@
 ---
 
 ## 🟦 Daily 3
+
+Fecha: 27/04/2025 Hora: 10:00 am
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
 
 | Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                               |
 |--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
