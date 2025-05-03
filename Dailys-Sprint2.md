@@ -1,33 +1,26 @@
-# Daily 1
+# 📝 Daily Meetings – Sprint Backlog 2 (Backend)
 
-23/01/2025
-hora: 10:00
+## 🟦 Daily 1
 
-Asistentes: 
+| Nombre           | Lo que he hecho                                                                       | Lo que estoy haciendo                                                            | Lo que planeo hacer                                                              |
+|------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| **Alexander Forero** | Desarrollo de los endpoints para eliminar ingresos mensuales y casuales (HU07)         | Validación de ingresos a eliminar y conexión con la base de datos                 | Iniciar lógica para listar gastos por categoría (HU09)                           |
+| **Manuel Pinzón**    | Configuración del modelo y repositorio para registrar gastos (HU08)                   | Implementación de lógica para almacenar gastos asociados a usuarios y fechas      | Comenzar HU10: modificar y eliminar gastos por categoría                         |
 
+---
 
-⬜ Manuel Pinzón-desarrollador  
-           
-⬜ Alexander Forero-desarrollador
+## 🟦 Daily 2
 
-| HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
-| - | - | - | - | - |
-|[HU05](HU05)| Manuel Pinzón | Codifiqué la quinta historia de usuario | Probar que se cumple con la funcionalidad | Codificar la séptima historia y empezar a hacer las pantallas correspondientes y hacer el pull request cuando se pruebe correctamente.|
-|[HU06](HU06)| Alexander Forero | Codifique la sexta historia de usuario | Probar que se cumple con la funcionalidad |Codificar la octava historia y empezar a hacer las pantallas correspondientes y hacer el pull request cuando se pruebe correctamente.|
+| Nombre           | Lo que he hecho                                                                      | Lo que estoy haciendo                                                            | Lo que planeo hacer                                                                  |
+|------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| **Alexander Forero** | Implementación y pruebas del listado de gastos por categoría (HU09)                   | Optimización de consultas SQL y ordenamiento de resultados                        | Preparar lógica de visualización de gastos en formato JSON para gráficos (HU11)       |
+| **Manuel Pinzón**    | Desarrollo de endpoints para modificar y eliminar gastos por categoría (HU10)         | Validaciones de edición/eliminación y protección de datos                         | Empezar a diseñar lógica de recordatorios automáticos (HU12)                          |
 
+---
 
-# Daily 2
-30/04/2025
-hora: 6:00 pm
+## 🟦 Daily 3
 
-Asistentes: 
-
-
-⬜ Manuel Pinzón-desarrollador  
-           
-⬜ Alexander Forero-desarrollador
-
-| HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
-| - | - | - | - | - |
-|[HU07](HU07)| Manuel Pinzón | Codifique la séptima historia de usuario| Probar que se cumple con la funcionalidad y hacer el pull request en la wiki | Empezar el tercer sprint y hacer lo correspondiente al frontend |
-|[HU08](HU08)| Alexander Forero | Codifique la octava historia de usuario |Probar que se cumple con la funcionalidad y hacer el pull request en la wiki| Empezar el tercer sprint y hacer lo correspondiente al frontend |
+| Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
+|------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| **Alexander Forero** | Estructura de respuesta para visualización de gastos en gráfico (HU11)                      | Generación de JSON agrupado por categoría y total gastado                              | Realizar documentación técnica de los endpoints implementados (HU07, HU09, HU11)          |
+| **Manuel Pinzón**    | Creación de la entidad y lógica inicial para recordatorios programados (HU12)               | Implementación de tareas programadas con temporizador (cron jobs)                      | Unificar validaciones y respuestas de errores para los módulos de gastos y recordatorios |
