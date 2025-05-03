@@ -4,7 +4,7 @@
 Fecha: 29/03/2025
 Hora: 10:00 am
 
-##Asistentes:
+## Asistentes:
 
 ⬜ Manuel Pinzón-desarrollador
 
