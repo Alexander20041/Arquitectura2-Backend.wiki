@@ -14,7 +14,7 @@
 | [HU11](HU11) | Como usuario, quiero visualizar mis gastos en un gráfico de torta para entender mejor mi distribución financiera. | Permite visualizar los gastos junto con el dinero disponible en un gráfico circular. | Alta |
 | [HU12](HU12) | Como usuario, quiero crear recordatorios de pagos para evitar olvidos y manejar mis finanzas mejor. | Permite crear recordatorios personalizables para pagos. | Alta |
 | [HU13](HU13) | Como usuario, quiero actualizar mis recordatorios a "pagado" o "vencido" para llevar un mejor control de mis obligaciones. | Permite la actualización del estado de los recordatorios y la cancelación de notificaciones programadas. | Media |
-| [HU14]| Como usuario, quiero eliminar recordatorios innecesarios. | Permite la eliminación del de los recordatorios y la cancelación de notificaciones programadas. | Media |
+| HU14| Como usuario, quiero eliminar recordatorios innecesarios. | Permite la eliminación del de los recordatorios y la cancelación de notificaciones programadas. | Media |
 | [HU15](HU15) | Como usuario, quiero establecer alertas para controlar mis gastos en cada categoría. | Permite crear alertas personalizadas cuando se sobrepasa un límite definido. | Media |
 | [HU17](HU17) | Como usuario, quiero modificar o eliminar alertas para gestionar mejor mis notificaciones de control de gastos. | Permite la modificación y eliminación de alertas. | Media |
 | [HU16](HU16) | Como usuario, quiero generar reportes gráficos para analizar mis gastos en diferentes periodos de tiempo. | Permite visualizar los gastos de forma semanal, mensual y anual. | Media |
