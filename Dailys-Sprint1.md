@@ -4,6 +4,12 @@
 Fecha: 29/03/2025
 Hora: 10:00 am
 
+##Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
 
 
 | Nombre           | Lo que he hecho                                                           | Lo que estoy haciendo                                                                        | Lo que planeo hacer                                                             |
@@ -14,6 +20,14 @@ Hora: 10:00 am
 ---
 
 ## 🟦 Daily 2
+Fecha: 05/04/2025
+Hora: 10:00 am
+
+##Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
 
 | Nombre           | Lo que he hecho                                                                | Lo que estoy haciendo                                                                       | Lo que planeo hacer                                                                 |
 |------------------|--------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
@@ -23,6 +37,16 @@ Hora: 10:00 am
 ---
 
 ## 🟦 Daily 3
+
+## 🟦 Daily 2
+Fecha: 09/04/2025
+Hora: 4:00p m
+
+##Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
 
 | Nombre           | Lo que he hecho                                                                  | Lo que estoy haciendo                                                                       | Lo que planeo hacer                                                                     |
 |------------------|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
