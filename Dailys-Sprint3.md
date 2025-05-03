@@ -1,25 +1,26 @@
-# Daily 1
+# 📝 Daily Meetings – Sprint Backlog 3 (Backend)
 
-Asistentes: 
+## 🟦 Daily 1
 
-⬜ Manuel Pinzón-desarrollador  
-           
-⬜ Alexander Forero-desarrollador
+| Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                        |
+|--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| **Alexander Forero** | Revisión de estructura para actualizar recordatorios a pagado o vencido (HU13)       | Implementación de lógica con estados y fechas para actualización automática           | Iniciar HU15: crear lógica para generar alertas personalizadas              |
+| **Manuel Pinzón**    | Eliminación de recordatorios desde la base de datos (HU14)                            | Validaciones y protección ante eliminación por error                                  | Comenzar con diseño de reportes gráficos desde el backend (HU16)           |
 
-| HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
-| - | - | - | - | - |
-|[HU08](HU08)| Manuel Pinzón | | | |
-|[HU09](HU09)| Alexander Forero | | | |
+---
 
+## 🟦 Daily 2
 
-# Daily 2
-Asistentes: 
+| Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                               |
+|--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| **Alexander Forero** | Estructura y endpoints para creación de alertas (HU15)                               | Validación de condiciones para la alerta y programación del disparador                 | Iniciar HU17: lógica para modificar y eliminar alertas                            |
+| **Manuel Pinzón**    | Implementación de consultas para generación de reportes gráficos (HU16)               | Agregación de datos por fecha y categoría, preparado para exportar                     | Empezar HU18: definición de lógica de recomendaciones basada en comportamiento     |
 
-⬜ Manuel Pinzón-desarrollador  
-           
-⬜ Alexander Forero-desarrollador
+---
 
-| HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
-| - | - | - | - | - |
-|[HU10](HU10)| Manuel Pinzón | | | |
-|[HU11](HU11)| Alexander Forero | | | |
+## 🟦 Daily 3
+
+| Nombre             | Lo que he hecho                                                                     | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                               |
+|--------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| **Alexander Forero** | Desarrollo y pruebas para modificar/eliminar alertas (HU17)                          | Integración de lógica de alertas con sistema de notificaciones                         | Documentar el flujo completo de alertas y recordatorios (HU13, HU15, HU17)        |
+| **Manuel Pinzón**    | Lógica de generación de recomendaciones inicial implementada (HU18)                  | Ajuste de reglas y condiciones basadas en historial de gastos                          | Revisar y documentar HU14, HU16 y HU18 para cierre de sprint                      |
