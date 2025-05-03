@@ -2,7 +2,9 @@
 
 | ID | Historia | PHU | Responsable |
 | - | - | - | - |
-|[HU08](HU08)| Registrar gastos |S| Manuel Pinzón |
-|[HU09](HU09)| Listar gastos por categoría |L| Alexander Forero |
-|[HU10](HU10)| Modificar y eliminar gastos por categoría |L| Manuel Pinzón |
-|[HU11](HU11)| Visualizar gastos en gráfico de torta |XL| Alexander Forero |
+|[HU13](HU13)| Actualizar recordatorios a pagado o vencido |S| Alexander Forero |
+|HU14| Eliminar Recordatorios |L| Manuel Pinzón|
+|HU15| Crear alertas |L| Alexander Forero|
+|HU16| Generar reportes de forma gráfica |L| Manuel Pinzón|
+|HU17| Modificar o eliminar alertas |L| Alexander Forero|
+|HU18| Generar recomendaciones |L| Manuel Pinzón|
