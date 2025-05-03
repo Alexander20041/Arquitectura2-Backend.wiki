@@ -2,6 +2,15 @@
 
 ## 🟦 Daily 1
 
+Fecha: 12/04/2025
+Hora: 4:00 pm
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
 | Nombre           | Lo que he hecho                                                                       | Lo que estoy haciendo                                                            | Lo que planeo hacer                                                              |
 |------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
 | **Alexander Forero** | Desarrollo de los endpoints para eliminar ingresos mensuales y casuales (HU07)         | Validación de ingresos a eliminar y conexión con la base de datos                 | Iniciar lógica para listar gastos por categoría (HU09)                           |
@@ -10,6 +19,14 @@
 ---
 
 ## 🟦 Daily 2
+Fecha: 15/04/2025
+Hora: 11:00 am
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
 
 | Nombre           | Lo que he hecho                                                                      | Lo que estoy haciendo                                                            | Lo que planeo hacer                                                                  |
 |------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
@@ -19,6 +36,15 @@
 ---
 
 ## 🟦 Daily 3
+
+Fecha: 15/04/2025
+Hora: 9:00 am
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
 
 | Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
