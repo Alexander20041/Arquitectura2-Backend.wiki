@@ -13,8 +13,8 @@ Asistentes:
 
 | Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** |     |   |      |
-| **Manuel Pinzón**    |           |                |   |
+| **Alexander Forero** |   Desarrollar la pantalla para la HU05 | Probando que se conecte con el backend y funcione correctamente | Hacer el pull request cuando me funcione la pantalla y empezar con HU07|
+| **Manuel Pinzón**    |   Desarrollar la pantalla para la HU04 | Probando que se conecte con el backend y funcione correctamente |Hacer el pull request cuando me funcione la pantalla y empezar con HU06|
 
 
 ## 🟦 Daily 5
