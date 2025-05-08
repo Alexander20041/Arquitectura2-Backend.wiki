@@ -14,8 +14,8 @@ Asistentes:
 
 | Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** |                      |  |       |
-| **Manuel Pinzón**    |            |                 |  |
+| **Alexander Forero** |        Hice el pull de HU08         |  Estoy haciendo las pantallas correspondientes a HU05 |   hacer el pull request para el front y continuar con la siguiente    |
+| **Manuel Pinzón**    |     Cree el repositorio del frontend e hice el pull de HU08      |          Estoy haciendo las pantallas correspondientes a HU04       | hacer el pull request para el front y continuar con la siguiente  |
 
 
 
