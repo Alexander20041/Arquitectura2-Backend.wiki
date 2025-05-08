@@ -50,3 +50,23 @@ Asistentes:
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
 | **Alexander Forero** | Estructura de respuesta para visualización de gastos en gráfico (HU11)                      | Generación de JSON agrupado por categoría y total gastado                              | Realizar documentación técnica de los endpoints implementados (HU07, HU09, HU11)          |
 | **Manuel Pinzón**    | Creación de la entidad y lógica inicial para recordatorios programados (HU12)               | Implementación de tareas programadas con temporizador (cron jobs)                      | Unificar validaciones y respuestas de errores para los módulos de gastos y recordatorios |
+
+## 🟦 Daily 4
+
+Fecha: 02/05/2025
+Hora: 9:00 pm
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
+⬜ Giovanni Briceño-desarrollador
+
+
+| Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
+|------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| **Alexander Forero** | Estructura de respuesta para visualización de gastos en gráfico (HU11)                      | Generación de JSON agrupado por categoría y total gastado                              | Realizar documentación técnica de los endpoints implementados (HU07, HU09, HU11)          |
+| **Manuel Pinzón**    | Creación de la entidad y lógica inicial para recordatorios programados (HU12)               | Implementación de tareas programadas con temporizador (cron jobs)                      | Unificar validaciones y respuestas de errores para los módulos de gastos y recordatorios |
+
