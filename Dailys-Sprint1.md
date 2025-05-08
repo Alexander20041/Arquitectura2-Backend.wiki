@@ -38,7 +38,6 @@ Hora: 10:00 am
 
 ## 🟦 Daily 3
 
-## 🟦 Daily 2
 Fecha: 09/04/2025
 Hora: 4:00 pm
 
