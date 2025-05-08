@@ -62,11 +62,11 @@ Asistentes:
 
 ⬜ Alexander Forero-desarrollador
 
-⬜ Giovanni Briceño-desarrollador
+⬜ Giovanni Briceño
 
 
 | Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** | Estructura de respuesta para visualización de gastos en gráfico (HU11)                      | Generación de JSON agrupado por categoría y total gastado                              | Realizar documentación técnica de los endpoints implementados (HU07, HU09, HU11)          |
-| **Manuel Pinzón**    | Creación de la entidad y lógica inicial para recordatorios programados (HU12)               | Implementación de tareas programadas con temporizador (cron jobs)                      | Unificar validaciones y respuestas de errores para los módulos de gastos y recordatorios |
+| **Alexander Forero** | Desarrolle mis historias de usuario correspondientes al backend                      | Haciendo los pull request y alojar el backend en render                         | Centrarme en realizar las pantallas y que se tenga el funcionamiento para la HU03    |
+| **Manuel Pinzón**    | Desarrolle mis historias de usuario correspondientes al backend               |  Haciendo los pull request  | Centrarme en realizar las pantallas y que se tenga el funcionamiento para la HU08 |
 
