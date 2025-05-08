@@ -1,5 +1,21 @@
 # 📝 Daily Meetings – Sprint Backlog 2 (Backend)
 
+## 🟦 Daily 6
+
+Fecha: 07/05/2025
+Hora: 8:00 pm
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
+| Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
+|------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| **Alexander Forero** |             |   |      |
+| **Manuel Pinzón**    |           |                |   |
+
 
 ## 🟦 Daily 5
 
