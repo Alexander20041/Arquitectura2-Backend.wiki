@@ -1,5 +1,21 @@
 # 📝 Daily Meetings – Sprint Backlog 2 (Backend)
 
+## 🟦 Daily 7
+
+Fecha: 08/05/2025
+Hora: 8:00 pm
+
+Asistentes:
+
+⬜ Manuel Pinzón-desarrollador
+
+⬜ Alexander Forero-desarrollador
+
+| Nombre           | Lo que he hecho| Lo que estoy haciendo  | Lo que planeo hacer                                                                       |
+|------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| **Alexander Forero** | Hice el pull request de la HU07 en el repositorio del front  | Programando y diseñando la pantallas HU05 | Hacer el pull request cuando me funcione la pantalla correspondiente a HU05|
+| **Manuel Pinzón**    |   Hice el pull request de la HU06 en el repositorio del front | Programando y diseñando la pantallas HU04 |Hacer el pull request cuando me funcione la pantalla correspondiente a HU04|
+
 ## 🟦 Daily 6
 
 Fecha: 07/05/2025
@@ -13,8 +29,8 @@ Asistentes:
 
 | Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** |   Desarrollar la pantalla para la HU05 | Probando que se conecte con el backend y funcione correctamente | Hacer el pull request cuando me funcione la pantalla y empezar con HU07|
-| **Manuel Pinzón**    |   Desarrollar la pantalla para la HU04 | Probando que se conecte con el backend y funcione correctamente |Hacer el pull request cuando me funcione la pantalla y empezar con HU06|
+| **Alexander Forero** |   Desarrollar la pantalla para la HU06 | Probando que se conecte con el backend y funcione correctamente | Hacer el pull request cuando me funcione la pantalla y empezar con HU04|
+| **Manuel Pinzón**    |   Desarrollar la pantalla para la HU07 | Probando que se conecte con el backend y funcione correctamente |Hacer el pull request cuando me funcione la pantalla y empezar con HU05|
 
 
 ## 🟦 Daily 5
