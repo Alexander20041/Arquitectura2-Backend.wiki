@@ -1,4 +1,4 @@
-# 📝 Daily Meetings – Sprint Backlog 2 (Backend)
+# 📝 Daily Meetings – Sprint Backlog 2 
 
 ## 🟦 Daily 7
 
