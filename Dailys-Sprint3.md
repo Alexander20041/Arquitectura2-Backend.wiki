@@ -3,8 +3,8 @@
 
 ## 🟦 Daily 2
 
-Fecha: 14/05/2025
-Hora: 8:00 pm
+Fecha: 15/05/2025
+Hora: 6:30 pm
 
 Asistentes:
 
