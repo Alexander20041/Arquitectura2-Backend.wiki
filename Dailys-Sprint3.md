@@ -14,8 +14,8 @@ Asistentes:
 
 | Nombre           | Lo que he hecho| Lo que estoy haciendo  | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** | Hice el pull request de la HU07 en el repositorio del front  | Programando y diseñando la pantallas HU05 | Hacer el pull request cuando me funcione la pantalla correspondiente a HU05|
-| **Manuel Pinzón**    |   Hice el pull request de la HU06 en el repositorio del front | Programando y diseñando la pantallas HU04 |Hacer el pull request cuando me funcione la pantalla correspondiente a HU04|
+| **Alexander Forero** | Pantalla funcional para cambiar estado de recordatorios (HU13)  | Creación de interfaz para generar alertas personalizadas (HU15) | Diseñar vista emergente (popup) o notificación visual para mostrar alertas|
+| **Manuel Pinzón**    |   Interfaz funcional para creación de recordatorios con validaciones (HU12) | Desarrollo de la pantalla para eliminar recordatorios (HU14) |Implementar botón de eliminar, confirmar con diálogo emergente y actualizar la vista|
 
 
 ## 🟦 Daily 2
@@ -31,8 +31,8 @@ Asistentes:
 
 | Nombre           | Lo que he hecho| Lo que estoy haciendo  | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** | Hice el pull request de la HU07 en el repositorio del front  | Programando y diseñando la pantallas HU05 | Hacer el pull request cuando me funcione la pantalla correspondiente a HU05|
-| **Manuel Pinzón**    |   Hice el pull request de la HU06 en el repositorio del front | Programando y diseñando la pantallas HU04 |Hacer el pull request cuando me funcione la pantalla correspondiente a HU04|
+| **Alexander Forero** | Finalicé la pantalla para listar gastos por categoría (HU09)  | Desarrollo de la interfaz para actualizar recordatorios como "pagado" o "vencido" (HU13) | Agregar botones o switches y probar el cambio visual del estado|
+| **Manuel Pinzón**    |   Terminé las pantallas de modificación y eliminación de gastos por categoría (HU10) | Diseño de la pantalla para crear recordatorios con fecha y descripción (HU12) |Probar campos obligatorios, selector de fecha y funcionalidad del botón de guardar|
 
 ## 🟦 Daily 1
 
