@@ -3,7 +3,7 @@
 
 ## 🟦 Daily 3
 
-Fecha: 15/05/2025
+Fecha: 16/05/2025
 Hora: 10:00 am
 
 Asistentes:
