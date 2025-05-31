@@ -97,7 +97,7 @@ Asistentes:
 | Nombre           | Lo que he hecho| Lo que estoy haciendo  | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
 | **Alexander Forero** | Finalicé la pantalla para listar gastos por categoría (HU09)  | Desarrollo de la interfaz para actualizar recordatorios como "pagado" o "vencido" (HU13) | Agregar botones o switches y probar el cambio visual del estado|
-| **Manuel Pinzón**    |   Terminé las pantallas de modificación y eliminación de gastos por categoría (HU10) | Diseño de la pantalla para crear recordatorios con fecha y descripción (HU12) |Probar campos obligatorios, selector de fecha y funcionalidad del botón de guardar|
+| **Manuel Pinzón**    |   Terminé las pantallas de modificación y eliminación de gastos por categoría (HU06) | Diseño de la pantalla para crear recordatorios con fecha y descripción (HU12) |Probar campos obligatorios, selector de fecha y funcionalidad del botón de guardar|
 
 ## 🟦 Daily 1
 
@@ -112,5 +112,5 @@ Asistentes:
 
 | Nombre           | Lo que he hecho| Lo que estoy haciendo  | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** | Subí el pull request de la HU05 (Pantalla de gastos)  | Diseño y maquetación de la pantalla para listar gastos por categoría (HU09) | Implementar el adaptador para mostrar los gastos filtrados por categoría |
-| **Manuel Pinzón**    |   Subí el pull request de la HU04 (Pantalla de ingreso de gastos) | Implementación de las pantallas para modificar y eliminar gastos por categoría (HU10) |Probar navegación, validaciones y feedback visual al eliminar o editar un gasto|
+| **Alexander Forero** | Subí el pull request de la HU02 y HU03 en el front | Diseño y maquetación de la pantalla para visualizar los gastos (HU09) | Implementar el adaptador para mostrar los gastos filtrados por categoría |
+| **Manuel Pinzón**    |   Subí el pull request de la HU01 y HU08 en el front | Implementación de las pantallas para modificar y eliminar gastos por categoría (HU13) |Probar navegación, validaciones y feedback visual al eliminar o editar un gasto|
