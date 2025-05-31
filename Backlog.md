@@ -24,7 +24,7 @@ Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se
 
 | ID | Historia | PHU | Horas | Sprint 1 | Sprint 2 | Sprint 3 |Responsable |
 | - | - | - | - | - | - | - | - | - | -|
-|[HU01](HU01)| Registrar usuarios |S| 15 | X | ||||Alexander Forero |
+|[HU01](HU01)| Registrar usuarios |S| 15 | X | |||Alexander Forero |
 |[HU02](HU02)| Autenticar usuarios|L| 48 | X ||||| Manuel Pinzón | 
 |[HU03](HU03)| Registrar ingresos mensuales|S| 15 | X |||||Alexander Forero |
 |[HU04](HU04)| Registrar ingresos casuales|S| 15 | X |  ||||Manuel Pinzón |
