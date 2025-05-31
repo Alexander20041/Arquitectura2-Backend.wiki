@@ -8,10 +8,10 @@
 ⬜ Manuel Pinzón - desarrollador  
 ⬜ Alexander Forero - desarrollador  
 
-| Nombre            | Lo que he hecho                                                   | Lo que estoy haciendo                                                 | Lo que planeo hacer                                                                 |
-|-------------------|-------------------------------------------------------------------|------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
-| Alexander Forero  | Pantalla funcional para cambiar estado de recordatorios (HU13)   | El pull en el front correspondiente a las historias                    | Diseñar vista emergente (popup) o notificación visual para mostrar alertas          |
-| Manuel Pinzón     | Interfaz funcional para creación de recordatorios con validaciones (HU12) | Desarrollo de la pantalla para eliminar recordatorios (HU14)           | Implementar botón de eliminar, confirmar con diálogo emergente y actualizar la vista |
+| Nombre            | Lo que he hecho                                                 | Lo que estoy haciendo                                                 | Lo que planeo hacer                                                                 |
+|-------------------|-----------------------------------------------------------------|------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| Alexander Forero  | Pantalla funcional para cambiar estado de recordatorios (HU13)  | El pull en el front correspondiente a las historias                    | Ajustar últimos detalles para el despliegue final del producto.         |
+| Manuel Pinzón     | Interfaz funcional para creación de recordatorios con validaciones (HU12) | Desarrollo de la pantalla para eliminar recordatorios (HU14)           | Probar la aplicación y sus funcionalidades con distintos dispositivos. |
 
 🟦 Daily 6  
 **Fecha:** 21/05/2025  **Hora:** 4:00 pm  
