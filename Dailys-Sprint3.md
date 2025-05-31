@@ -70,10 +70,11 @@
 ⬜ Manuel Pinzón - desarrollador  
 ⬜ Alexander Forero - desarrollador  
 
-| Nombre            | Lo que he hecho                                                   | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                              |
-|-------------------|-------------------------------------------------------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
-| Alexander Forero  | Finalicé la pantalla para listar gastos por categoría (HU09)     | Desarrollo de la interfaz para actualizar recordatorios como "pagado" o "vencido" (HU13) | Agregar botones o switches y probar el cambio visual del estado                   |
-| Manuel Pinzón     | Terminé las pantallas de modificación y eliminación de gastos por categoría (HU06) | Diseño de la pantalla para crear recordatorios con fecha y descripción (HU12)           | Probar campos obligatorios, selector de fecha y funcionalidad del botón de guardar |
+| Nombre            | Lo que he hecho                                                 | Lo que estoy haciendo                                                   | Lo que planeo hacer                                                                 |
+|-------------------|-----------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| Alexander Forero  | Pantallas funcionales HU02 Autenticar usuarios y HU03 Registrar ingresos mensuales   | Desarrollo de las pantallas HU_ 11 Visualizar Gastos interactivos, HU 07 Eliminar Ingresos  | Empezar a desarrollar pantallas y funcionalidades para la HU 04 Registrar ingresos Casuales        |
+| Manuel Pinzón     | Pantallas funcionales  HU01 Registrar Usuario y HU08 Registrar Gastos | Desarrollo de las pantallas HU06 Modificar Ingresos Casuales y HU 08 Registrar Gastos     | Empezar a desarrollar pantallas y funcionalidades para la HU05 Modificar Ingresos Mensuales  |
+
 
 🟦 Daily 1  
 **Fecha:** 14/05/2025  **Hora:** 8:00 pm  
