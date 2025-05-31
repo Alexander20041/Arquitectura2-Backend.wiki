@@ -64,6 +64,8 @@ Asistentes:
 | **Alexander Forero** | Pantalla funcional para cambiar estado de recordatorios (HU13)  | Creación de interfaz para generar alertas personalizadas (HU15) | Diseñar vista emergente (popup) o notificación visual para mostrar alertas|
 | **Manuel Pinzón**    |   Interfaz funcional para creación de recordatorios con validaciones (HU12) | Desarrollo de la pantalla para eliminar recordatorios (HU14) |Implementar botón de eliminar, confirmar con diálogo emergente y actualizar la vista|
 
+
+
 ## 🟦 Daily 3
 
 Fecha: 16/05/2025
