@@ -13,7 +13,7 @@ Asistentes:
 
 | Nombre           | Lo que he hecho| Lo que estoy haciendo  | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** | Pantalla funcional para cambiar estado de recordatorios (HU13)  | Creación de interfaz para generar alertas personalizadas (HU15) | Diseñar vista emergente (popup) o notificación visual para mostrar alertas|
+| **Alexander Forero** | Pantalla funcional para cambiar estado de recordatorios (HU13)  | El pull en el front correspondiente a las historias  | Diseñar vista emergente (popup) o notificación visual para mostrar alertas|
 | **Manuel Pinzón**    |   Interfaz funcional para creación de recordatorios con validaciones (HU12) | Desarrollo de la pantalla para eliminar recordatorios (HU14) |Implementar botón de eliminar, confirmar con diálogo emergente y actualizar la vista|
 
 ## 🟦 Daily 6
