@@ -24,12 +24,12 @@ Para el desarrollo la historia de usuario pivote (HU02: Autenticar usuarios), se
 
 | ID | Historia | PHU | Horas | Sprint 1 | Sprint 2 | Sprint 3 |Responsable |
 | - | - | - | - | - | - | - | - | - | -|
-|[HU01](HU01)| Registrar usuarios |S| 15 | X | |||Alexander Forero |
-|[HU02](HU02)| Autenticar usuarios|L| 48 | X ||||| Manuel Pinzón | 
-|[HU03](HU03)| Registrar ingresos mensuales|S| 15 | X |||||Alexander Forero |
-|[HU04](HU04)| Registrar ingresos casuales|S| 15 | X |  ||||Manuel Pinzón |
-|[HU05](HU05)| Modificar ingresos mensuales |S| 15 |X| ||||Alexander Forero |
-|[HU06](HU06)| Modificar ingresos casuales |S| 15 |X| |||| Manuel Pinzón |
+|[HU01](HU01)| Registrar usuarios |S| 15 | X |||Alexander Forero |
+|[HU02](HU02)| Autenticar usuarios|L| 48 | X ||| Manuel Pinzón | 
+|[HU03](HU03)| Registrar ingresos mensuales|S| 15 | X |||Alexander Forero |
+|[HU04](HU04)| Registrar ingresos casuales|S| 15 | X |||Manuel Pinzón |
+|[HU05](HU05)| Modificar ingresos mensuales |S| 15 |X|||Alexander Forero |
+|[HU06](HU06)| Modificar ingresos casuales |S| 15 |X||| Manuel Pinzón |
 |[HU07](HU07)| Eliminar ingresos ,mensuales y casuales |S| 15 || X ||||Alexander Forero |
 |[HU08](HU08)| Registrar gastos |S| 18 ||X|||| Manuel Pinzón |
 |[HU09](HU09)| Listar gastos por categoría |L| 30 ||X||||Alexander Forero |
