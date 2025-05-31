@@ -72,7 +72,7 @@ Asistentes:
 
 | Nombre           | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                 | Lo que planeo hacer                                                                       |
 |------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| **Alexander Forero** | Desarrolle mis historias de usuario correspondientes al backend                      | Haciendo los pull request y alojar el backend en render                         | Centrarme en realizar las pantallas y que se tenga el funcionamiento para la HU03    |
+| **Alexander Forero** | Termine el desarrollo de mis historias de usuario correspondientes al backend    | Haciendo los pull request y alojar el backend en render                         | Centrarme en realizar las pantallas y que se tenga el funcionamiento para la HU03    |
 | **Manuel Pinzón**    | Desarrolle mis historias de usuario correspondientes al backend               |  Haciendo los pull request, hacer unas pantallas del front correspondientes a los mockups  | Centrarme en realizar las pantallas y que se tenga el funcionamiento para la HU08 |
 
 ## 🟦 Daily 3
