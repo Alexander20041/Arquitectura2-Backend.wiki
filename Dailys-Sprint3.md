@@ -47,7 +47,7 @@
 | Nombre            | Lo que he hecho                                                 | Lo que estoy haciendo                                                   | Lo que planeo hacer                                                                 |
 |-------------------|-------------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
 | Alexander Forero  | Pantalla funcional HU09 Listar Gastos Por Categoría  | Desarrollo de la pantalla HU 12 Crear Recordatorios | Empezar a desarrollar pantallas y funcionalidades para la HU14 Eliminar Recordatorios        |
-| Manuel Pinzón     | Pantalla funcional HU05 Modificar Ingresos Mensuales | Desarrollo de la pantalla HU13 Modificar Recordatorios    | Empezar a desarrollar pantallas y funcionalidades para la HU13 Modificar Recordatorios  |
+| Manuel Pinzón     | Pantalla funcional HU05 Modificar Ingresos Mensuales | Desarrollo de la pantalla HU 10 Eliminar Y Modificar Gastos    | Empezar a desarrollar pantallas y funcionalidades para la HU13 Modificar Recordatorios  |
 
 🟦 Daily 3  
 **Fecha:** 16/05/2025  **Hora:** 10:00 am  
@@ -56,10 +56,12 @@
 ⬜ Manuel Pinzón - desarrollador  
 ⬜ Alexander Forero - desarrollador  
 
-| Nombre            | Lo que he hecho                                                   | Lo que estoy haciendo                                                   | Lo que planeo hacer                                                                 |
-|-------------------|-------------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
-| Alexander Forero  | Pantalla funcional para cambiar estado de recordatorios (HU13)   | Creación de interfaz para generar alertas personalizadas (HU15)         | Diseñar vista emergente (popup) o notificación visual para mostrar alertas          |
-| Manuel Pinzón     | Interfaz funcional para creación de recordatorios con validaciones (HU12) | Desarrollo de la pantalla para eliminar recordatorios (HU14)             | Implementar botón de eliminar, confirmar con diálogo emergente y actualizar la vista |
+| Nombre            | Lo que he hecho                                                 | Lo que estoy haciendo                                                   | Lo que planeo hacer                                                                 |
+|-------------------|-----------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| Alexander Forero  | Pantalla funcional HU04 Registrar ingresos Casuales  | Desarrollo de la pantalla HU09 Listar Gastos Por Categoría | Empezar a desarrollar pantallas y funcionalidades para la HU 12 Crear Recordatorios        |
+| Manuel Pinzón     | Pantalla funcional HU 06 Modificar Ingresos Casuales | Desarrollo de la pantalla HU05 Modificar Ingresos Mensuales    | Empezar a desarrollar pantallas y funcionalidades para la HU10 Eliminar Y Modificar Gastos  |
+
+
 
 🟦 Daily 2  
 **Fecha:** 15/05/2025  **Hora:** 6:30 pm  
